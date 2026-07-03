@@ -1,0 +1,14 @@
+# Dependencies (none required at runtime; only dev tooling installs here)
+node_modules/
+package-lock.json
+pnpm-lock.yaml
+
+# Env / secrets (none used by this build — kept for safety)
+.env
+.env.local
+.env.*.local
+
+# OS / editor
+.DS_Store
+*.log
+out.txt

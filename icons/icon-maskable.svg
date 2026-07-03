@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Rebuild Protocol">
+  <rect width="512" height="512" fill="#11151b"/>
+  <!-- keep art inside the maskable safe zone (~80% centre) -->
+  <g stroke-linecap="round" fill="none">
+    <line x1="176" y1="256" x2="336" y2="256" stroke="#e7eaee" stroke-width="22"/>
+    <line x1="176" y1="212" x2="176" y2="300" stroke="#d8a25a" stroke-width="34"/>
+    <line x1="336" y1="212" x2="336" y2="300" stroke="#5fb8a6" stroke-width="34"/>
+    <line x1="146" y1="228" x2="146" y2="284" stroke="#d8a25a" stroke-width="26"/>
+    <line x1="366" y1="228" x2="366" y2="284" stroke="#5fb8a6" stroke-width="26"/>
+  </g>
+  <text x="256" y="358" text-anchor="middle" font-family="'Barlow Semi Condensed',sans-serif" font-weight="700" font-size="54" letter-spacing="3" fill="#8a95a3">RP</text>
+</svg>

@@ -1,0 +1,15 @@
+{
+  "name": "rebuild-protocol",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A personal, shoulder-aware strength-rebuild PWA. No build step, no backend keys — installable and offline.",
+  "type": "module",
+  "scripts": {
+    "start": "node server.mjs",
+    "serve": "node server.mjs",
+    "test": "node --test tests/engine.test.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

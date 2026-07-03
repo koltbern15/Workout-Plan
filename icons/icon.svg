@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Rebuild Protocol">
+  <rect width="512" height="512" rx="96" fill="#11151b"/>
+  <rect width="512" height="512" rx="96" fill="url(#g)"/>
+  <defs>
+    <radialGradient id="g" cx="80%" cy="12%" r="90%">
+      <stop offset="0" stop-color="#d8a25a" stop-opacity="0.16"/>
+      <stop offset="0.6" stop-color="#11151b" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <!-- dumbbell -->
+  <g stroke-linecap="round" fill="none">
+    <line x1="150" y1="256" x2="362" y2="256" stroke="#e7eaee" stroke-width="26"/>
+    <line x1="150" y1="200" x2="150" y2="312" stroke="#d8a25a" stroke-width="40"/>
+    <line x1="362" y1="200" x2="362" y2="312" stroke="#5fb8a6" stroke-width="40"/>
+    <line x1="112" y1="222" x2="112" y2="290" stroke="#d8a25a" stroke-width="32"/>
+    <line x1="400" y1="222" x2="400" y2="290" stroke="#5fb8a6" stroke-width="32"/>
+  </g>
+  <text x="256" y="410" text-anchor="middle" font-family="'Barlow Semi Condensed',sans-serif" font-weight="700" font-size="70" letter-spacing="4" fill="#8a95a3">RP</text>
+</svg>

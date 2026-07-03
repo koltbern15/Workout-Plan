@@ -1,0 +1,15 @@
+{
+  "name": "Rebuild Protocol",
+  "short_name": "Rebuild",
+  "description": "A personal, shoulder-aware strength-rebuild trainer. Runs the program, drives progressive overload, and tracks pain per movement.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#11151b",
+  "theme_color": "#11151b",
+  "icons": [
+    { "src": "./icons/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" },
+    { "src": "./icons/icon-maskable.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "maskable" }
+  ]
+}
